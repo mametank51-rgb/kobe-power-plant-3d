@@ -1,9 +1,9 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kobe Power Plant 3D • V7.0 Public</title>
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kobe Power Plant 3D • V9.1 Public</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#183247;color:white;font:14px system-ui,sans-serif;overflow:hidden}canvas{display:block;touch-action:none}header,footer{position:fixed;left:0;right:0;display:flex;align-items:center;gap:10px;padding:22px 3vw;pointer-events:none}header{top:0;background:linear-gradient(#102435a8,transparent)}footer{bottom:0;background:linear-gradient(transparent,#0b1927ad);justify-content:center}b{font-size:19px;letter-spacing:.08em}small{display:block;font:11px system-ui;letter-spacing:.1em;margin-top:4px}button,select{font:inherit;color:white;background:#102534e6;border:1px solid #ffffff40;border-radius:9px;height:41px;padding:0 14px;cursor:pointer;pointer-events:auto}button:hover,button.on{background:#acebda;color:#142e3a}header div{margin-right:auto}aside{position:fixed;right:3vw;top:90px;border:1px solid #ffffff40;background:#102534ef;border-radius:14px;padding:14px;width:245px;max-height:65vh;overflow:auto}aside button,aside select{width:100%;margin:3px 0}#loading{position:fixed;inset:0;background:#132b39;display:grid;place-content:center;text-align:center;line-height:2}#loading:before{content:'KOBE  /  04';letter-spacing:.3em;color:#acebda}#tags{position:fixed;inset:0;pointer-events:none}#tags button{position:absolute;transform:translate(-50%,-100%);font-size:12px;border-bottom:2px solid #acebda;height:32px;white-space:nowrap}#info{position:fixed;left:3vw;bottom:110px;max-width:min(80vw,315px);line-height:1.8;background:#102534ed;border-radius:10px;padding:14px}#fps{font:12px monospace}#hint{position:fixed;bottom:77px;left:0;right:0;text-align:center;text-shadow:0 1px 4px #000;pointer-events:none}
 @media(max-width:720px){header,footer{gap:5px;padding:14px 9px}b{font-size:13px}small{font-size:9px;letter-spacing:0}button,select{font-size:12px;padding:0 8px;max-width:32vw}aside button,aside select{max-width:100%}#hint{bottom:64px}#fps{position:absolute;top:68px;left:12px}#tags button{font-size:10px}}
 select{appearance:none;-webkit-appearance:none;line-height:39px;padding-right:22px;background-image:linear-gradient(45deg,transparent 50%,white 50%),linear-gradient(135deg,white 50%,transparent 50%);background-size:5px 5px;background-repeat:no-repeat;background-position:calc(100% - 12px) 50%,calc(100% - 7px) 50%}</style>
-<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+
 <style>
 #learn{color:#082b34;background:#a7f0dc;font-weight:700}
 #flow{position:fixed;inset:auto 50% 15px auto;transform:translateX(50%);width:min(870px,96vw);background:#0d2230f5;border:1px solid #91becb77;border-radius:15px;padding:13px 18px;box-shadow:0 7px 32px #04182b66;--accent:#9df1d7}
@@ -33,15 +33,15 @@ select{appearance:none;-webkit-appearance:none;line-height:39px;padding-right:22
 <nav><button id="back" aria-label="前へ">‹</button><div id="steps"></div><button id="advance" aria-label="次へ">›</button><button id="play"></button></nav>
 </section></div>
 <div id="tags"></div>
-<header><div><b>KOBE POWER PLANT</b><small id="subtitle"></small></div><select id="mode" aria-label="Mode"></select><span id="fps"></span><button id="learn">発電フロー</button><button id="lang">EN</button><button id="menu"></button></header><div id="publicNotice">V7.0 公開版 ｜ 外観以外は架空設備・仮想条件<br><a href="./gypsum-lab.html">軽量版ラボ</a> · <a href="./exterior-v4.html">旧版の外観</a></div>
+<header><div><b>KOBE POWER PLANT</b><small id="subtitle"></small></div><select id="mode" aria-label="Mode"></select><span id="fps"></span><button id="learn">発電フロー</button><button id="lang">EN</button><button id="menu"></button></header><div id="publicNotice">V9.1 公開版｜内部・数値は架空の教育モデル <a href="./gypsum-lab.html">軽量ラボ</a> · <a href="./v7.html">V7.0</a></div>
 <small id="hint"></small><footer><select id="view"></select><select id="sky"></select><button id="spin"></button><button id="labels"></button></footer>
-<aside hidden><select id="quality"><option>ECO</option><option>STANDARD</option><option>HIGH</option><option>ULTRA</option><option>AUTO</option><option>MOBILE</option><option>CINEMATIC</option></select><button id="film"></button><button id="texture"></button><button id="wire"></button><button id="speed"></button><button id="full"></button><button id="shot"></button></aside>
+<aside hidden><select id="quality"><option>LOW</option><option>MEDIUM</option><option>HIGH</option><option>ULTRA</option><option>AUTO</option><option>MOBILE</option><option>CINEMATIC</option></select><button id="film"></button><button id="texture"></button><button id="wire"></button><button id="speed"></button><button id="full"></button><button id="shot"></button></aside>
 <style>
 :root{--mint:#94f3d6;--panel:rgba(10,26,37,.93)}
 header{padding:15px 2vw;background:linear-gradient(#071520db,transparent);z-index:4}
 header b{font-size:15px;letter-spacing:.14em}header small{color:var(--mint)}
 #mode{font-weight:650;border-color:#91e6cb99;max-width:34vw}
-#loading{z-index:80}#loading:before{content:"KOBE / V7.0 PUBLIC"}
+#loading{z-index:80}#loading:before{content:"KOBE    /    09     /     CT-121"}
 aside{z-index:10;top:72px}
 #desk{position:fixed;left:2vw;top:88px;max-width:min(315px,88vw);color:#f6fcff;text-shadow:0 2px 6px #001522}
 #badge{font:600 11px monospace;color:var(--mint);letter-spacing:.16em}
@@ -61,10 +61,30 @@ input{accent-color:var(--mint);width:92px}
 .walk #cross{display:block}#help{font:12px monospace;color:#9ceaca;margin-bottom:6px;background:#102534dc;height:32px}
 #tray .step{width:38px;padding:0}#loading{font-size:13px}
 @media(max-width:800px){header{padding:10px 7px;gap:4px;flex-wrap:wrap}header b{font-size:10px;letter-spacing:.04em}#subtitle{font-size:8px}header button,header select{height:34px;padding:0 7px;font-size:11px;line-height:30px}#mode{max-width:37vw;width:141px;padding-right:16px;background-position:calc(100% - 9px) 50%,calc(100% - 4px) 50%}#desk{top:62px}#tray{bottom:8px}#tray button,#tray select{font-size:12px;padding:0 8px;height:33px;max-width:90vw}#tray select{padding-right:19px}#fps{top:63px;left:auto;right:10px}#story{max-height:43vh;overflow:auto}#pick{bottom:155px}aside{top:68px}}
-@media(max-width:460px){header b{font-size:0}header b:after{content:"KOBE";font-size:14px}#subtitle{font-size:0}#subtitle:after{content:"3D • V7.0";font-size:9px}#mode{width:123px}}
+@media(max-width:460px){header b{font-size:0}header b:after{content:"KOBE";font-size:14px}#subtitle{font-size:0}#subtitle:after{content:"3D • V9.1";font-size:9px}#mode{width:123px}}
 @media(max-height:480px){#desk{top:60px}#story{max-height:42vh;overflow:auto}#tray{bottom:4px}}
 </style>
 <style>#story{backdrop-filter:blur(12px)} </style><div id="desk"><button id="help"></button><div id="story" hidden></div></div><div id="tray"></div><div id="pick"></div><i id="cross"></i>
 <div id="info" hidden></div><div id="loading">神戸発電所　外観モデルを準備中</div>
-<script type="module" src="./v7-public.js"></script>
-<style>#publicNotice{position:fixed;left:8px;bottom:95px;z-index:93;max-width:94vw;background:#102534ed;padding:6px 10px;border-radius:8px;color:#d1ebe8;font-size:11px;line-height:1.4}#publicNotice a{color:#a7f0dc}body.lab #publicNotice{left:auto;right:8px;bottom:6px;pointer-events:auto} @media(max-width:800px){#publicNotice{bottom:66px}body.lab #publicNotice{bottom:auto;top:78px;font-size:8px;line-height:1.35;right:4px;padding:4px}}</style></html>
+<!--The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+--><style>#publicNotice{position:fixed;z-index:95;left:8px;bottom:9px;background:#112637ed;color:#e4f5f4;max-width:94vw;padding:4px 8px;border-radius:5px;font:11px system-ui}#publicNotice a{color:#b3eede}body.eight #publicNotice{left:auto;right:6px;bottom:auto;top:52px;font-size:9px;pointer-events:none}body.eight #publicNotice a{pointer-events:auto}</style><script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script><script type="module" src="./v91-public.js"></script></html>
