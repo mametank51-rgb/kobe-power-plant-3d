@@ -1,0 +1,940 @@
+{
+  "date": "2026-12-15",
+  "downloaded": 21,
+  "used": 20,
+  "failed_assets": [],
+  "notes": "素材セット単位。配管セットは形状のみ。鋼種は見た目の近似。ライブラリは別計上。",
+  "assets": [
+    {
+      "name": "asphalt_02",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0-1.0",
+      "input_resolution": "2048×2048",
+      "processed": {
+        "asphalt_02A.jpg": [
+          1024,
+          1024
+        ],
+        "asphalt_02N.jpg": [
+          1024,
+          1024
+        ],
+        "asphalt_02D.jpg": [
+          2048,
+          2048
+        ]
+      },
+      "use": "舗装道路",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "asphalt_02",
+          "file": "asphalt_02_Diffuse.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+          "bytes": 3075676,
+          "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "asphalt_02",
+          "file": "asphalt_02_nor_gl.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_gl_2k.jpg",
+          "bytes": 4943950,
+          "sha256": "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "asphalt_02",
+          "file": "asphalt_02_arm.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_arm_2k.jpg",
+          "bytes": 1299186,
+          "sha256": "ed70e88640e4ed51cf1c3e57cb20db26983599b20b867c2526439e3a2c849fea",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "asphalt_02",
+          "file": "asphalt_02_Displacement.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_disp_2k.jpg",
+          "bytes": 1131595,
+          "sha256": "943f254ed5e1504131547b35afe3798771cdda33842b7fdc6c0288b8312a44b0",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ]
+    },
+    {
+      "name": "concrete",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/concrete",
+      "license": "CC0-1.0",
+      "input_resolution": "2048×2048",
+      "processed": {
+        "concrete_floor_01D.jpg": [
+          2048,
+          2048
+        ],
+        "concreteD.jpg": [
+          1024,
+          1024
+        ],
+        "concreteA.jpg": [
+          1024,
+          1024
+        ],
+        "concrete_floor_01N.jpg": [
+          1024,
+          1024
+        ],
+        "concrete_floor_01A.jpg": [
+          1024,
+          1024
+        ],
+        "concreteN.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "岸壁",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "concrete",
+          "file": "concrete_Diffuse.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete/concrete_diff_2k.jpg",
+          "bytes": 2265804,
+          "sha256": "92a0b37c2f64630ba776b514f3276ecbb98cd59a23dea2c7b83b3c63bc3e4f7a",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "concrete",
+          "file": "concrete_nor_gl.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete/concrete_nor_gl_2k.jpg",
+          "bytes": 589619,
+          "sha256": "74bd74e02c00565c84d89f6a73fe672ba4fe254c5b43d83eaca0eb7be5159265",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "concrete",
+          "file": "concrete_arm.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete/concrete_arm_2k.jpg",
+          "bytes": 559238,
+          "sha256": "642131193dffaf8bb1f505ba91d1342f375b8657920912ab29150d3241dca6c3",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "concrete",
+          "file": "concrete_Displacement.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete/concrete_disp_2k.jpg",
+          "bytes": 569304,
+          "sha256": "9c2da331a1f05a92684612a866b294f7f72aac02ba218f20aa0666de943ac160",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ]
+    },
+    {
+      "name": "concrete_floor_01",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/concrete_floor_01",
+      "license": "CC0-1.0",
+      "input_resolution": "2048×2048",
+      "processed": {
+        "concrete_floor_01D.jpg": [
+          2048,
+          2048
+        ],
+        "concrete_floor_01N.jpg": [
+          1024,
+          1024
+        ],
+        "concrete_floor_01A.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "構内床",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "concrete_floor_01",
+          "file": "concrete_floor_01_Diffuse.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_diff_2k.jpg",
+          "bytes": 2967720,
+          "sha256": "ca24c52dabae67ef49093f91d8f9b9e5328a3b9fcb1327742ff6181ee542e017",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "concrete_floor_01",
+          "file": "concrete_floor_01_nor_gl.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_nor_gl_2k.jpg",
+          "bytes": 3261423,
+          "sha256": "796b010208e346bbeec4c468f286c3892852a454f77cb516d6f4a6e7c240de01",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "concrete_floor_01",
+          "file": "concrete_floor_01_arm.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_arm_2k.jpg",
+          "bytes": 760362,
+          "sha256": "a2d1d01781c61a4b4e18bc23b0d5c54308ed5d5886948e3ca9f367ffb6ebc31f",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "concrete_floor_01",
+          "file": "concrete_floor_01_Displacement.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_01/concrete_floor_01_disp_2k.jpg",
+          "bytes": 1016483,
+          "sha256": "1f7a0076dd979587914552d1fb3407b3ce7e595161a0e456aa7094b485917a5b",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ]
+    },
+    {
+      "name": "corrugated_iron_03",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/corrugated_iron_03",
+      "license": "CC0-1.0",
+      "input_resolution": "2048×2048",
+      "processed": {
+        "corrugated_iron_03D.jpg": [
+          2048,
+          2048
+        ],
+        "corrugated_iron_03A.jpg": [
+          1024,
+          1024
+        ],
+        "corrugated_iron_03N.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "外壁、屋根、搬送カバー",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "corrugated_iron_03",
+          "file": "corrugated_iron_03_Diffuse.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron_03/corrugated_iron_03_diff_2k.jpg",
+          "bytes": 1908641,
+          "sha256": "7b3f4f849dd634f54548b3b552ebeae723266f782163341185c94094e2eb7991",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "corrugated_iron_03",
+          "file": "corrugated_iron_03_nor_gl.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron_03/corrugated_iron_03_nor_gl_2k.jpg",
+          "bytes": 1950629,
+          "sha256": "9f865a4de4753a9cc0987c4e665ec935c7dd28d3c6cd80c4dd2000d64c2fcfc3",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "corrugated_iron_03",
+          "file": "corrugated_iron_03_arm.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron_03/corrugated_iron_03_arm_2k.jpg",
+          "bytes": 1193928,
+          "sha256": "67e732253e52fd04089ba16c9757ced090c5331144f29600fc8ffeb32aaf5f2b",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "asset": "corrugated_iron_03",
+          "file": "corrugated_iron_03_Displacement.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron_03/corrugated_iron_03_disp_2k.jpg",
+          "bytes": 1069485,
+          "sha256": "43c1872f30630c3c54b03b8f444b0b9c978ae766cc07ef1ba557234f1d4c33a2",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ]
+    },
+    {
+      "name": "modular_industrial_pipes_01",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/modular_industrial_pipes_01",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {},
+      "use": "ラックの継手（Mesh.007）",
+      "used": true,
+      "processing": "指定メッシュのみ取り出し。位置・スケール調整、元UV使用、共通金属材を再割当。元のテクスチャは保管のみ。",
+      "downloads": [
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/modular_industrial_pipes_01.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf",
+          "bytes": 15014,
+          "sha256": "455d3a0fe95b7900a08cbebb23cfb2c341672fcb67ae7355d776e53cfa3d0688"
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_arm_1k.jpg",
+          "bytes": 898932,
+          "sha256": "4c65dcb651a3d345517fa93ad7c6e48f2388f4e8bb347446f70317c16049867b",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_diff_1k.jpg",
+          "bytes": 553576,
+          "sha256": "c0233f66b18e3374dfbbb8c8078a41f6571a0809d3eb14dd9d3c332265cfde7b",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_nor_gl_1k.jpg",
+          "bytes": 725187,
+          "sha256": "84a43ca11a4f1ac84f7fc8336a4e9b7b333d30c13e540f3ff42e662dc6f91b53",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/modular_industrial_pipes_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_industrial_pipes_01/modular_industrial_pipes_01.bin",
+          "bytes": 515160,
+          "sha256": "2e11e1a7dabd56b1e158364f48b0b388bf316fcab61a01274740db75dbafa448"
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_nor_gl_1k.jpg",
+          "bytes": 674568,
+          "sha256": "ed4728fde567efe420e3a6e1bdc4238b26c2782218737c7e2de88eeca1e91fb2",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_arm_1k.jpg",
+          "bytes": 860825,
+          "sha256": "7fff7d4604491eeb7531ad5f7520517015c72ec7316d1e865d62f23f976dfed6",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_industrial_pipes_01",
+          "file": "parts/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_diff_1k.jpg",
+          "bytes": 580676,
+          "sha256": "ef8a75c402a8871903dcaa147b023d57c640d0de4c7a8acdfdee822861656a92",
+          "resolution": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "modular_pipes",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/modular_pipes",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {},
+      "use": "ラックの弁（pipe_valve_large_metal）",
+      "used": true,
+      "processing": "指定メッシュのみ取り出し。位置・スケール調整、元UV使用、共通金属材を再割当。元のテクスチャは保管のみ。",
+      "downloads": [
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/modular_pipes.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_pipes/modular_pipes_1k.gltf",
+          "bytes": 107409,
+          "sha256": "29d55a79397c42309075143336c016f19d731b4ff4b724446ef177fce90878de"
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/textures/modular_pipes_metal_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_metal_nor_gl_1k.jpg",
+          "bytes": 703461,
+          "sha256": "ddcbd7c584f7e08ff4f292f6e25c10a4d2990cadf8b75a30e618791d78d66a00",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/textures/modular_pipes_metal_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_metal_diff_1k.jpg",
+          "bytes": 765956,
+          "sha256": "251194bac04df52465296b213e5926ac46a26ecf85ddbba8b6777bbbca625a38",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/textures/modular_pipes_metal_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_metal_arm_1k.jpg",
+          "bytes": 746872,
+          "sha256": "6074f1f6bc7ee8d6322d72cecef3527e5640ec39a586c430236bec56adbc3437",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/textures/modular_pipes_pvc_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_pvc_nor_gl_1k.jpg",
+          "bytes": 546139,
+          "sha256": "c34c5ba542b46d45e6bebaafd54d19e3bf74855ba769215ebac754943757cc2f",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/textures/modular_pipes_pvc_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_pvc_diff_1k.jpg",
+          "bytes": 704052,
+          "sha256": "ac43e8c9ae46c406f10308a8bbc5925bf31c21f41895adea637b3963b573f174",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/textures/modular_pipes_pvc_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_pvc_arm_1k.jpg",
+          "bytes": 776291,
+          "sha256": "52b09a5020b1e3dee4d4d808dfd7c8a0d64b1da9b29054b7a143159fac04b39b",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "asset": "modular_pipes",
+          "file": "parts/modular_pipes/modular_pipes.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_pipes/modular_pipes.bin",
+          "bytes": 1465048,
+          "sha256": "7ebd9cd06e30f55ec78cc5cf2b89a45907ef919c36817e26f1d0544c6c7d54eb"
+        }
+      ]
+    },
+    {
+      "name": "Metal032",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Metal032",
+      "license": "CC0-1.0",
+      "input_resolution": "2048×2048",
+      "processed": {
+        "Metal032A.jpg": [
+          1024,
+          1024
+        ],
+        "Metal032D.jpg": [
+          2048,
+          2048
+        ],
+        "Metal032N.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "煙突・タンク",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Metal032",
+          "file": "Metal032.zip",
+          "url": "https://ambientcg.com/get?file=Metal032_2K-JPG.zip",
+          "bytes": 13036124,
+          "sha256": "4b8884843c490963d5734be036c35639d064e7a817eb61145322f69c6c19895a"
+        }
+      ]
+    },
+    {
+      "name": "Metal009",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Metal009",
+      "license": "CC0-1.0",
+      "input_resolution": "2048×2048",
+      "processed": {
+        "Metal009N.jpg": [
+          1024,
+          1024
+        ],
+        "Metal009D.jpg": [
+          2048,
+          2048
+        ],
+        "Metal009A.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "光沢配管（ステンレス調）",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Metal009",
+          "file": "Metal009.zip",
+          "url": "https://ambientcg.com/get?file=Metal009_2K-JPG.zip",
+          "bytes": 16660145,
+          "sha256": "6f79f53d5073e65707c5765316fa9257f4604e1790093be5a51ed8226761a7f0"
+        }
+      ]
+    },
+    {
+      "name": "Metal038",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Metal038",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "Metal038N.jpg": [
+          1024,
+          1024
+        ],
+        "Metal038D.jpg": [
+          1024,
+          1024
+        ],
+        "Metal038A.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "サイロ・煙突頭部（亜鉛めっき調）",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Metal038",
+          "file": "Metal038.zip",
+          "url": "https://ambientcg.com/get?file=Metal038_1K-JPG.zip",
+          "bytes": 5291072,
+          "sha256": "804a0e45cc923c71277f89b7e1a7b95bd8786899254e43692eb781b8c3981aae"
+        }
+      ]
+    },
+    {
+      "name": "Metal027",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Metal027",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "Metal027A.jpg": [
+          1024,
+          1024
+        ],
+        "Metal027N.jpg": [
+          1024,
+          1024
+        ],
+        "Metal027D.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "塗装した脚部",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Metal027",
+          "file": "Metal027.zip",
+          "url": "https://ambientcg.com/get?file=Metal027_1K-JPG.zip",
+          "bytes": 6311401,
+          "sha256": "12b2d9996d532cf8a31820d24f2ea83e3217b89da060c4fb29c3c5177535ac72"
+        }
+      ]
+    },
+    {
+      "name": "Concrete034",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Concrete034",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "Concrete034N.jpg": [
+          1024,
+          1024
+        ],
+        "Concrete034A.jpg": [
+          1024,
+          1024
+        ],
+        "Concrete034D.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "建屋基礎",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Concrete034",
+          "file": "Concrete034.zip",
+          "url": "https://ambientcg.com/get?file=Concrete034_1K-JPG.zip",
+          "bytes": 3657575,
+          "sha256": "5839d284d94ffb8d2a56df742ec522b13dd311c52dbd42b8fd33f0409ceedb81"
+        }
+      ]
+    },
+    {
+      "name": "Asphalt012",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Asphalt012",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "Asphalt012N.jpg": [
+          1024,
+          1024
+        ],
+        "Asphalt012D.jpg": [
+          1024,
+          1024
+        ],
+        "Asphalt012A.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "荷役ヤード",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Asphalt012",
+          "file": "Asphalt012.zip",
+          "url": "https://ambientcg.com/get?file=Asphalt012_1K-JPG.zip",
+          "bytes": 8507722,
+          "sha256": "c077e5d1b21a4333829bb655043ee6a45ddcf82fef850528f91f4305ac11193d"
+        }
+      ]
+    },
+    {
+      "name": "MetalWalkway014",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/MetalWalkway014",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "MetalWalkway014N.jpg": [
+          1024,
+          1024
+        ],
+        "MetalWalkway014A.jpg": [
+          1024,
+          1024
+        ],
+        "MetalWalkway014D.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "架台床",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "MetalWalkway014",
+          "file": "MetalWalkway014.zip",
+          "url": "https://ambientcg.com/get?file=MetalWalkway014_1K-JPG.zip",
+          "bytes": 8551448,
+          "sha256": "541003d1848d32928158f7b920ffda04c8205f5782a508f0563200bd3fda7db3"
+        }
+      ]
+    },
+    {
+      "name": "DiamondPlate009",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/DiamondPlate009",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "DiamondPlate009N.jpg": [
+          1024,
+          1024
+        ],
+        "DiamondPlate009A.jpg": [
+          1024,
+          1024
+        ],
+        "DiamondPlate009D.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "点検床",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "DiamondPlate009",
+          "file": "DiamondPlate009.zip",
+          "url": "https://ambientcg.com/get?file=DiamondPlate009_1K-JPG.zip",
+          "bytes": 9774915,
+          "sha256": "86bd439bb12f00c96f1a12cd827165e85f39295f3d1ab8f915c4b5714bc618e0"
+        }
+      ]
+    },
+    {
+      "name": "Grass001",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Grass001",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "Grass001A.jpg": [
+          1024,
+          1024
+        ],
+        "Grass001N.jpg": [
+          1024,
+          1024
+        ],
+        "Grass001D.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "緑地",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Grass001",
+          "file": "Grass001.zip",
+          "url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+          "bytes": 10710313,
+          "sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb"
+        }
+      ]
+    },
+    {
+      "name": "Metal021",
+      "source": "ambientCG",
+      "page": "https://ambientcg.com/a/Metal021",
+      "license": "CC0-1.0",
+      "input_resolution": "1024×1024",
+      "processed": {
+        "Metal021A.jpg": [
+          1024,
+          1024
+        ],
+        "Metal021D.jpg": [
+          1024,
+          1024
+        ],
+        "Metal021N.jpg": [
+          1024,
+          1024
+        ]
+      },
+      "use": "変色した配管",
+      "used": true,
+      "processing": "Base color・GL法線・AO/粗さ/金属度のRGBパック。JPEG再圧縮。素材別に彩度・明度・コントラストを調整。高さは未適用。",
+      "downloads": [
+        {
+          "asset": "Metal021",
+          "file": "Metal021.zip",
+          "url": "https://ambientcg.com/get?file=Metal021_1K-JPG.zip",
+          "bytes": 6986024,
+          "sha256": "91ec6aa94d93b626a9eaf167d6df27b95b3e02a3e96ee2c51987296211713f38"
+        }
+      ]
+    },
+    {
+      "name": "kloofendal_48d_partly_cloudy_puresky",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "input_resolution": [
+        "1024",
+        "512"
+      ],
+      "processed": {},
+      "use": "晴天・朝",
+      "used": true,
+      "processing": "RGBEをThree.jsで復号、環境光はPMREM。",
+      "downloads": [
+        {
+          "asset": "kloofendal_48d_partly_cloudy_puresky",
+          "file": "kloofendal_48d_partly_cloudy_puresky.hdr",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+          "bytes": 1435119,
+          "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798"
+        }
+      ]
+    },
+    {
+      "name": "kloofendal_overcast_puresky",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+      "license": "CC0-1.0",
+      "input_resolution": [
+        "1024",
+        "512"
+      ],
+      "processed": {},
+      "use": "曇天",
+      "used": true,
+      "processing": "RGBEをThree.jsで復号、環境光はPMREM。",
+      "downloads": [
+        {
+          "asset": "kloofendal_overcast_puresky",
+          "file": "kloofendal_overcast_puresky.hdr",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_overcast_puresky_1k.hdr",
+          "bytes": 1174053,
+          "sha256": "5f98aa01d43a49cd899299751a978b3e5559a76300198b5dd2d9c68ecc4ad130"
+        }
+      ]
+    },
+    {
+      "name": "industrial_sunset",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/industrial_sunset",
+      "license": "CC0-1.0",
+      "input_resolution": [
+        "1024",
+        "512"
+      ],
+      "processed": {},
+      "use": "夕暮れ",
+      "used": true,
+      "processing": "RGBEをThree.jsで復号、環境光はPMREM。",
+      "downloads": [
+        {
+          "asset": "industrial_sunset",
+          "file": "industrial_sunset.hdr",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/industrial_sunset_1k.hdr",
+          "bytes": 1640864,
+          "sha256": "808d615bfa3cf8836810a4379c5007a060db283434005b41939b4b4bbc5ae7a7"
+        }
+      ]
+    },
+    {
+      "name": "overcast_industrial_courtyard",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/overcast_industrial_courtyard",
+      "license": "CC0-1.0",
+      "input_resolution": [
+        "1024",
+        "512"
+      ],
+      "processed": {},
+      "use": "予備、描画不使用",
+      "used": false,
+      "processing": "未加工",
+      "downloads": [
+        {
+          "asset": "overcast_industrial_courtyard",
+          "file": "overcast_industrial_courtyard.hdr",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/overcast_industrial_courtyard_1k.hdr",
+          "bytes": 1492745,
+          "sha256": "34dafd32b607256c61113c3c757a99a6d3e6b211953da77e4417d749d001def3"
+        }
+      ]
+    },
+    {
+      "name": "dikhololo_night",
+      "source": "Poly Haven",
+      "page": "https://polyhaven.com/a/dikhololo_night",
+      "license": "CC0-1.0",
+      "input_resolution": [
+        "1024",
+        "512"
+      ],
+      "processed": {},
+      "use": "夜景",
+      "used": true,
+      "processing": "RGBEをThree.jsで復号、環境光はPMREM。",
+      "downloads": [
+        {
+          "asset": "dikhololo_night",
+          "file": "dikhololo_night.hdr",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/dikhololo_night_1k.hdr",
+          "bytes": 1745132,
+          "sha256": "6861489f983cdc0c22435b781a3487171bd25f25f9cc52c46ac402d48e08249e"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "name": "Three.js",
+      "version": "0.170.0",
+      "source": "https://registry.npmjs.org/three/-/three-0.170.0.tgz",
+      "license": "MIT"
+    }
+  ]
+}
